@@ -4,6 +4,18 @@ A warm, dark color scheme and UI theme for [Sublime Text](https://www.sublimetex
 built around a muted gold, rose, and dusty-pink palette. Easy on the eyes for
 long sessions, with just enough color variety to keep syntax readable.
 
+## Screenshots
+
+The UI theme — sidebar, tabs and status bar warmed toward the same palette:
+
+![Gold Rose UI theme in Sublime Text, showing the sidebar file tree, the active
+tab in rose gold, and the status bar](https://res.cloudinary.com/zacharytruong/image/upload/v1785131278/screenshot_1_jhwk9n.jpg)
+
+The color scheme — Markdown headings, links, inline code and emphasis:
+
+![Gold Rose syntax highlighting in a Markdown file, with rose gold headings,
+slate blue links and highlighted inline code](https://res.cloudinary.com/zacharytruong/image/upload/v1785131278/screenshot_2_rd0k2y.jpg)
+
 ## What's included
 
 - **Gold Rose.sublime-color-scheme** — the syntax color scheme.
