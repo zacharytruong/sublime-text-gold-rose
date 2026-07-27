@@ -1,0 +1,8 @@
+# Claude Code local settings, session state and git worktrees
+.claude/
+
+# Sublime Text user-specific project state
+*.sublime-workspace
+
+# macOS
+.DS_Store
