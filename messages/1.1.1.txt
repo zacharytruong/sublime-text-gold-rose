@@ -1,0 +1,12 @@
+Gold Rose 1.1.1
+===============
+
+Fixed:
+  • Sidebar top strip. The 1.1.0 divider change left the strip above the
+    file tree unpainted, so the black window background showed through as
+    a dark gap. The whole sidebar column is filled again, with the 1px
+    rose gold divider preserved on the right edge.
+
+No action needed — the fix applies automatically after the theme updates.
+If the gap lingers, re-select the theme:
+  Preferences → Select Theme… → Gold Rose
