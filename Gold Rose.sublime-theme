@@ -27,10 +27,21 @@
   },
 
   "rules": [
-    // Side bar. Adaptive tints sidebar_container per window lightness, so
-    // pin it here rather than relying on the dark_bg variable alone.
+    // Side bar. Draw a 1px rose gold divider on the sidebar's right edge:
+    // layer0's rose gold tint is confined to the 9-slice border region
+    // (draw_center:false + inner_margin right=1), and content_margin reserves
+    // that 1px strip so the sidebar_tree background below does not cover it.
+    // The sidebar body itself is painted by the sidebar_tree rule.
     {
       "class": "sidebar_container",
+      "layer0.tint": "var(gold_rose_accent)",
+      "layer0.opacity": 1.0,
+      "layer0.draw_center": false,
+      "layer0.inner_margin": [0, 0, 1, 0],
+      "content_margin": [0, 0, 1, 0]
+    },
+    {
+      "class": "sidebar_tree",
       "layer0.tint": "var(gold_rose_bg)",
       "layer0.opacity": 1.0
     },

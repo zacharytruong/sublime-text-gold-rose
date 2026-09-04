@@ -1,0 +1,11 @@
+Gold Rose 1.1.0
+===============
+
+New:
+  • Rose gold sidebar divider. The sidebar's right edge now shows a 1px
+    rose gold line (#B76E79), so the file tree and the editor are clearly
+    separated instead of blending into one dark field.
+
+No action needed — the divider appears automatically after the theme
+updates. If you don't see it, re-select the theme:
+  Preferences → Select Theme… → Gold Rose
