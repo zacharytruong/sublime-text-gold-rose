@@ -1,6 +1,9 @@
 # Claude Code local settings, session state and git worktrees
 .claude/
 
+# Local planning artifacts (not part of the distributed package)
+plans/
+
 # Sublime Text user-specific project state
 *.sublime-workspace
 
